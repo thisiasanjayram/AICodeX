@@ -1,0 +1,6 @@
+{
+  "name": "AI Code Assistant Demo",
+  "description": "Futuristic product demo of a premium AI Code Assistant, showcasing cinematic storyboard rendering and real-time interactive code intelligence powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
